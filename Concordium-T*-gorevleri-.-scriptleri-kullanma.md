@@ -10,7 +10,8 @@ https://github.com/EmreNOP/Testnet4-Challenges/blob/master/challenge-OT4-T2/conc
 https://github.com/EmreNOP/Testnet4-Challenges/blob/master/challenge-OT4-T3/conc-OT4-T3.sh
 
 # T4 
-_guncellenecek burasi_
+https://github.com/EmreNOP/conc-NOP/blob/main/T4_1.sh
+developed by @depasty#7902
 
 
 Kurulumlar ve calistirma = 
