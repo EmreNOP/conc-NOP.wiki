@@ -2,14 +2,15 @@
 T* gorevlerini manual yapmak istemeyen ve script ile yapacak olan arkadaslar icin scriptler su sekilde. 
 ------------------------------------------------------------------------------------------------------------
 
-T1
+# T1
 https://github.com/EmreNOP/Testnet4-Challenges/blob/master/challenge-OT4-T1/conc-OT4-T1-2.sh
-T2
+# T2
 https://github.com/EmreNOP/Testnet4-Challenges/blob/master/challenge-OT4-T2/conc-OT4-T2.sh
-T3
+# T3
 https://github.com/EmreNOP/Testnet4-Challenges/blob/master/challenge-OT4-T3/conc-OT4-T3.sh
 
-T4 icin bir script e gerek yok. Alttaki komutu tarih ve saatleri mevcut saatlerinize gore guncelleyerek calistiracaksiniz. 
+# T4 
+icin bir script e gerek yok. Alttaki komutu tarih ve saatleri mevcut saatlerinize gore guncelleyerek calistiracaksiniz. 
 
 concordium-client transaction send-gtu-scheduled --schedule "50 at 2021-01-01T12:00:00Z, 50 at 2021-01-01T12:00:00Z, 50 at 2021-01-01T12:00:00Z, 50 at 2021-01-01T12:00:00Z, 50 at 2021-01-01T12:00:00Z, 50 at 2021-01-01T12:00:00Z, 50 at 2021-01-01T12:00:00Z" --receiver B --sender A
 
