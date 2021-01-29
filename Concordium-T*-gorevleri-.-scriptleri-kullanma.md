@@ -10,9 +10,7 @@ https://github.com/EmreNOP/Testnet4-Challenges/blob/master/challenge-OT4-T2/conc
 https://github.com/EmreNOP/Testnet4-Challenges/blob/master/challenge-OT4-T3/conc-OT4-T3.sh
 
 # T4 
-icin bir script e gerek yok. Alttaki komutu tarih ve saatleri mevcut saatlerinize gore guncelleyerek calistiracaksiniz. 
-
-`concordium-client transaction send-gtu-scheduled --amount 0.1 --schedule "50 at 2021-01-01T12:00:00Z, 50 at 2021-01-01T12:00:00Z, 50 at 2021-01-01T12:00:00Z, 50 at 2021-01-01T12:00:00Z, 50 at 2021-01-01T12:00:00Z, 50 at 2021-01-01T12:00:00Z, 50 at 2021-01-01T12:00:00Z" --receiver B --sender A`
+_guncellenecek burasi_
 
 
 Kurulumlar ve calistirma = 
@@ -141,3 +139,7 @@ tarzi bir cikti aliyorsaniz. Cron a yazdiginiz satir hatalidir tekrar kontrol ed
 `"send 123456\n"`
 
 Eger bu sekilde bir hata aliyorsaniz scriptleri ustteki linklerden guncelleyin. Hala aliyor iseniz; belirttigim log dosyalarina bakin. Daha fazla detay bulacaksiniz. 
+------------------------------------
+Alttaki uyariyi goruyorsaniz T1 icerisinde onay beklemeden tx yaptigimiz icin. 100 talep edilmesine ragmen 121 tx yapioruz. Bazilarinin fail olmasi ihtimaline karsi. Gormezden gelebilirsiniz.
+[0m[93mWarning: There is a pending transaction with nonce 1, but last committed one has 0.
+         This transaction will have nonce 2 and might hang if the pending transaction fails.
