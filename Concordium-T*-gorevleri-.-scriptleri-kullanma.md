@@ -12,7 +12,7 @@ https://github.com/EmreNOP/Testnet4-Challenges/blob/master/challenge-OT4-T3/conc
 # T4 
 icin bir script e gerek yok. Alttaki komutu tarih ve saatleri mevcut saatlerinize gore guncelleyerek calistiracaksiniz. 
 
-`concordium-client transaction send-gtu-scheduled --schedule "50 at 2021-01-01T12:00:00Z, 50 at 2021-01-01T12:00:00Z, 50 at 2021-01-01T12:00:00Z, 50 at 2021-01-01T12:00:00Z, 50 at 2021-01-01T12:00:00Z, 50 at 2021-01-01T12:00:00Z, 50 at 2021-01-01T12:00:00Z" --receiver B --sender A`
+`concordium-client transaction send-gtu-scheduled --amount 0.1 --schedule "50 at 2021-01-01T12:00:00Z, 50 at 2021-01-01T12:00:00Z, 50 at 2021-01-01T12:00:00Z, 50 at 2021-01-01T12:00:00Z, 50 at 2021-01-01T12:00:00Z, 50 at 2021-01-01T12:00:00Z, 50 at 2021-01-01T12:00:00Z" --receiver B --sender A`
 
 
 Kurulumlar ve calistirma = 
