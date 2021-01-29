@@ -70,7 +70,7 @@ sekilde satir goreceksiniz. (ornek satir) # ile baslayan tum satirlar aciklama s
 Onerim root kullanicisin cron u nu kullanmamaniz. Mumkun oldugu kadar concordium u calistirdiginiz kullanicinin cron una yazin.
 Bunun icin mevcut kullanicida iken;
 
-crontab -e
+`crontab -e`
 
 komutunu calistirmaniz ve cron satirini buraya yazmaniz. 
 Cron "dakina saat gun ay yil kullanici komut/script" seklinde yazilir. Kullanicilarin kendi cron larina yazdigimiz icin biz cron satirlarinda kullanici adi belirtmeyecegiz ve satiri su sekilde guncelleyecegiz:
@@ -110,7 +110,7 @@ RUN 2021-01-30 - 4
 sekilde ciktilar verecektir. Bu cok onemli degil. Asil loglar yukarida belittigim sekilde. 
 Script hata vermemis calismis demektir. (genede T3.log gib dosyalarida kontrol edin)
 
-##################
+------------------------------------
 `mspawn ./concordium-client --grpc-ip 127.0.0.01 --grpc-port 10000 account decrypt --amount 1 --sender 3ptMy1QsYJs4VCrFCuGk7uUJejcuRLvW27tpwEBbjRwKyC6H7N --no-confirm`
 `[91mError: Key directory for account '3ptMy1QsYJs4VCrFCuGk7uUJejcuRLvW27tpwEBbjRwKyC6H7N' not found.`
        `Did you forget to add the account (using 'config account add')?`
@@ -119,19 +119,19 @@ Bu hatayi goruyor iseniz
 mobil wallet tan export ettiginiz dosyayi tekrar import edin.
 import ederken `--name` paremetresini kullanmayin. Kullanmadiginiz zaman tum accountlari import etmis olacaksiniz ve bu hatayi almayacaksiniz. 
 
-###################
+------------------------------------
 `Service cron status `
 
 ile cron un durumuna bakabilirsiniz bir hata gormemeniz lazim.
 
-###################
+------------------------------------
 `"/tmp/crontab.OaY0nD/crontab":30: bad minute`
 `errors in crontab file, can't install.`
 `Do you want to retry the same edit? (y/n)`
 
 tarzi bir cikti aliyorsaniz. Cron a yazdiginiz satir hatalidir tekrar kontrol edin.
 
-##################
+------------------------------------
 `send: spawn id exp3 not open`
     `while executing`
 `"send 123456\n"`
