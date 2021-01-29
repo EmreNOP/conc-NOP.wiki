@@ -101,6 +101,10 @@ gibi icerigine bakabilirsiniz.
 
 Ek notlar
 ------------------------------
+Kanit olarak log dosyasi saglamayacagiz. Su an icin istenmedi. 
+Adreslerimizi verecegiz sadece. Bu yuzden uretilen loglar sadece hata ayiklamak ve takip etmek icin.
+
+------------------------------
 Script leri manual calistirir iseniz;
 RUN 2021-01-30 - 1
 RUN 2021-01-30 - 2
